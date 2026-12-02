@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bubbleRoot"
+    android:layout_width="64dp"
+    android:layout_height="64dp"
+    android:background="@drawable/bg_floating_bubble"
+    android:elevation="8dp">
+
+    <TextView
+        android:id="@+id/tvBubbleLabel"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="CHUVA"
+        android:textColor="#FFFFFF"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+</FrameLayout>
