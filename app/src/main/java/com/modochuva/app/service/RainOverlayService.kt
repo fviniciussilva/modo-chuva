@@ -219,7 +219,7 @@ class RainOverlayService : Service() {
         return NotificationCompat.Builder(this, CHANNEL_ID)
             .setContentTitle(title)
             .setContentText(text)
-            .setSmallIcon(android.R.drawable.ic_menu_compass)
+            .setSmallIcon(R.drawable.ic_rain_tile)
             .setContentIntent(openIntent)
             .setOngoing(true)
             .addAction(0, toggleLabel, toggleIntent)
